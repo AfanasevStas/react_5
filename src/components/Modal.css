@@ -1,0 +1,13 @@
+﻿.small
+{
+	width: 40%;
+	cursor:pointer;
+	margin:240px auto;
+}
+.big
+{
+	width:90%;
+	cursor:pointer;
+	margin:24px;
+	box-shadow:0px 0px 16px 4px gray;
+}
